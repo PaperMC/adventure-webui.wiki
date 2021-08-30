@@ -8,7 +8,7 @@ When the user clicks the save button, they will be given a command which provide
 There are multiple ways to use this API but some examples are provided below.
 
 ## Java API
-_Coming soon..._
+See [this gist](https://gist.github.com/kezz/8c96aa538a3079c6f8a452a9005038d6) for an example Java API that you can include in your project.
 
 ## Web API
 All requests should be prefixed with the URL of the adventure-webui instance that you are making the request to.
