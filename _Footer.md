@@ -1,0 +1,1 @@
+For support with adventure-webui, visit the [Kyori Discord](https://discord.gg/MMfhJ8F).
