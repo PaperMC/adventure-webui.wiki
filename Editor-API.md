@@ -19,7 +19,7 @@ Make a POST request to `example.com/api/editor/input` with the following JSON pa
 {
   "input": "<red>This is my input!",
   "command": "/myplugin save motd {token}",
-  "application: "MyPlugin"
+  "application": "MyPlugin"
 }
 ```
 
